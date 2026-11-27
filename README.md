@@ -62,3 +62,9 @@ This section supplements the maintainer-authored README above. The original text
 - Predicting house prices with linear regression
 - Classifying a sample using k-nearest neighbours
 - Applying Bayes' theorem to spam classification
+
+---
+
+## Repository navigation
+
+[Alphabetical file index](FILE_INDEX.md)
