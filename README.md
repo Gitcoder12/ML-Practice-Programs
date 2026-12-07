@@ -1,5 +1,23 @@
 # ML Practice Programs
 
+<!-- BOOK-NAV-START -->
+## Contents
+
+| Chapter | Type |
+|---|---|
+| 01 · [Programs](#programs) | Chapter |
+| 02 · [Run Any Program](#run-any-program) | Chapter |
+| 03 · [Author](#author) | Chapter |
+| 04 · [AI-maintained project notes (secondary — 2026-11-13)](#ai-maintained-project-notes-secondary-2026-11-13) | Chapter |
+| 05 · [Engineering Audit & Handover — 2026-11-17](#engineering-audit-handover-2026-11-17) | Chapter |
+| 06 · [Confirmed findings](#confirmed-findings) | Section |
+| 07 · [Next actions](#next-actions) | Section |
+| 08 · [Examples Used](#examples-used) | Chapter |
+<!-- BOOK-NAV-END -->
+
+---
+
+
 Foundational ML algorithms implemented from scratch in NumPy — no sklearn, no magic. Built to understand what's actually happening inside the models.
 
 ## Programs
@@ -63,8 +81,3 @@ This section supplements the maintainer-authored README above. The original text
 - Classifying a sample using k-nearest neighbours
 - Applying Bayes' theorem to spam classification
 
----
-
-## Repository navigation
-
-[Alphabetical file index](FILE_INDEX.md)
