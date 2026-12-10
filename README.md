@@ -1,16 +1,26 @@
-# ML Practice Programs
+# ML Mastery
 
-Foundational ML algorithms implemented from scratch in NumPy — no sklearn, no magic. Built to understand what's actually happening inside the models.
+A hands-on machine learning learning lab: implement core algorithms from scratch, understand the mathematics behind them, test edge cases, and build toward reliable applied ML.
 
-## Programs
+## Learning path
 
-| File | Algorithm | Concept |
-|------|-----------|---------|
-| `linear_regression.py` | Linear Regression | Gradient descent, MSE |
-| `knn_classifier.py` | K-Nearest Neighbours | Euclidean distance, majority vote |
-| `naive_bayes.py` | Gaussian Naive Bayes | Bayes theorem, log-likelihood |
+| Stage | Focus | Outcome |
+|---|---|---|
+| 1. Foundations | NumPy, vectors, matrices, probability, statistics | Understand the building blocks |
+| 2. Core algorithms | Regression, KNN, Naive Bayes and more | Implement models from scratch |
+| 3. Evaluation | Train/test splits, metrics, cross-validation, leakage checks | Measure models correctly |
+| 4. Optimization | Gradient descent, regularization, feature scaling | Improve learning behavior |
+| 5. Applied ML | Real datasets, preprocessing, pipelines | Build reproducible workflows |
 
-## Run Any Program
+## Current programs
+
+| File | Algorithm | Concepts |
+|---|---|---|
+| `programs/linear_regression.py` | Linear Regression | Gradient descent, mean squared error |
+| `programs/knn_classifier.py` | K-Nearest Neighbours | Euclidean distance, majority vote |
+| `programs/naive_bayes.py` | Gaussian Naive Bayes | Bayes' theorem, log-likelihood |
+
+## Run a program
 
 ```bash
 python programs/linear_regression.py
@@ -18,53 +28,22 @@ python programs/knn_classifier.py
 python programs/naive_bayes.py
 ```
 
-Requires: `numpy` only.
+**Dependency:** NumPy.
+
+## Working principles
+
+- Prefer clear implementations over black-box shortcuts.
+- Explain the mathematics and assumptions behind each algorithm.
+- Add tests for normal cases, edge cases, and invalid inputs.
+- Separate demonstration datasets from real-world evaluation.
+- Record measured results; never present synthetic-demo accuracy as a benchmark.
 
 ## Author
 
-Dharavath Satvik — M.Tech CSE, Amity Hyderabad
-
-
----
-
-## AI-maintained project notes (secondary — 2026-11-13)
-
-This section supplements the maintainer-authored README above. The original text has been restored verbatim from Git-history baseline `feaca5aded57436f4fae073bbc1cbe0a54c7d1b8`; this addendum does not replace or certify the original claims.
-
-- The current source tree, runtime data and tests are the implementation source of truth. Roadmap items, draft PRs and AI-generated descriptions are not shipped features by themselves.
-- Preserve real and maintainer-provided data. Never silently substitute generated or placeholder data. Clearly label and isolate synthetic fixtures.
-- Mark unverified sources, identifiers, metrics, benchmark results and external claims as unknown/unverified rather than guessing.
-- Verify setup, execution, tests and public claims against the exact current commit before using this repository in a job, research or academic application.
-- See [MODEL_AUDIT_ROUTER.md](MODEL_AUDIT_ROUTER.md) for independent model review instructions and the merge gate.
+Dharavath Satvik
 
 ---
 
-## Engineering Audit & Handover — 2026-11-17
+## Engineering notes
 
-**Review scope:** default branch `main`; static inspection of `programs/knn_classifier.py`. Runtime tests were not executed.
-
-### Confirmed findings
-- `KNNClassifier.fit()` stores arrays without checking that inputs are non-empty, two-dimensional, length-aligned, or shape-compatible.
-- `predict_single()` assumes `fit()` has already been called. Calling it before fitting will fail indirectly rather than raising a clear model-state error.
-- When `k` exceeds the number of training samples, slicing silently uses all available samples instead of rejecting or warning about the configuration.
-- The example uses a seeded synthetic two-class dataset; its printed accuracy is a demonstration result, not a benchmark on a real dataset.
-
-### Next actions
-1. Validate training/prediction shapes, empty arrays, label alignment, and fitted state.
-2. Define and test behavior for `k > n_samples` and deterministic vote ties.
-3. Add unit tests for distance, fit, prediction, invalid inputs, and the other algorithms.
-
-**Verification status:** static KNN inspection only; example execution and automated tests remain unverified.
-
----
-
-## Examples Used
-- Predicting house prices with linear regression
-- Classifying a sample using k-nearest neighbours
-- Applying Bayes' theorem to spam classification
-
----
-
-## Repository navigation
-
-[Alphabetical file index](FILE_INDEX.md)
+The source tree and tests are the implementation source of truth. Verify setup, execution, and test results against the exact commit before relying on claims in academic or professional work.
